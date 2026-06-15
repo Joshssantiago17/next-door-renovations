@@ -2,13 +2,22 @@ export default function Home() {
   return (
   <main className="min-h-screen bg-white text-gray-900">
   <section className="bg-black text-white py-20 px-6 text-center">
+  <img
+    src="/logo.png"
+    alt="Next Door Renovations"
+    className="mx-auto mb-6 w-72"
+  />
   <h1 className="text-5xl font-bold mb-4">
-  Next Door Renovations NY
+    Next Door Renovations NY
   </h1>
-  
   <p className="text-xl mb-8">
-  Quality Renovations, Repairs & Handyman Services
+    Quality Renovations, Repairs & Handyman Services
   </p>
+  <p className="text-lg mb-6">
+    Call or Text (518) 723-6789
+</p>
+  
+ 
   
   <button className="bg-yellow-500 text-black px-6 py-3 rounded-lg font-bold">
   Request Free Estimate
